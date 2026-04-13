@@ -1,0 +1,44 @@
+# . - empty,
+# o - dot, O - big dot, ^ - gate
+# $ - pacman,T - doow to tunel
+# vertical doube line at right - 51 or !
+# vertical doubl line at left  - 50 or I
+# hor double line at top    = 48 or ==
+# hor double line at bottom = 49 or _=
+# down-right single arc - 34  
+# left-down  single arc - 35
+# up-right single arc   - 36 
+# left-up  single arc   - 37
+#   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28  
+ 1:52 == == == == == == == == == == == == 53 52 == == == == == == == == == == == == 53
+ 2:I   o  o  o  o  o  o  o  o  o  o  o  o  |  |  o  o  o  o  o  o  o  o  o  o  o  o  !
+ 3:I   O 34  -  - 35  o 34  -  -  - 35  o  |  |  o 34  -  -  - 35  o 34  -  - 35  o  !
+ 4:I   o  |  .  .  |  o  |  .  .  .  |  o  |  |  o  |  .  .  .  |  o  |  .  .  |  O  !
+ 5:I   o 36  -  - 37  o 36  -  -  - 37  o 36 37  o 36  -  -  - 37  o 36  -  - 37  o  !
+ 6:I   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  !
+ 7:I   o 34  -  - 35  o 34 35  o 34  -  -  -  -  -  - 35  o 34 35  o 34  -  - 35  o  !
+ 8:I   o 36  -  - 37  o  |  |  o 36  -  - 35 34  -  - 37  o  |  |  o 36  -  - 37  o  !
+ 9:I   o  o  o  o  o  o  |  |  o  o  o  o  |  |  o  o  o  o  |  |  o  o  o  o  o  o  !
+10:54 _= _= _= _= 57  o  | 36  -  - 35  .  |  |  . 34  -  - 37  |  o 56 _= _= _= _= 55
+11: .  .  .  .  .  I  o  | 34  -  - 37  . 36 37  . 36  -  - 35  |  o  !  .  .  .  .  .
+12: .  .  .  .  .  I  o  |  |  .  .  .  .  .  .  .  .  .  . 33  |  o  !  .  .  .  .  .
+13: .  .  .  .  .  I  o 33  |  .  .  .  . BL  .  .  .  .  . 33  |  o  !  .  .  .  .  .
+14:== == == == == 58  o 36 37  . .  56 49  ^ 49 57  .  .  . 36 37  o 59 == == == == ==
+15: T  .  .  .  .  .  o  .  .  .  . !  PI IN CL  I  .  .  .  .  .  o  .  .  .  . .   T
+16:_= _= _= _= _= 57  o 34 35  . .  59 == == == 58  .  .  . 34 35  o 56 _= _= _= _= _=
+17: .  .  .  .  .  I  o  |  |  . .   .  .  .  .  .  .  .  .  |  |  o  !  .  .  .  .  .
+18: .  .  .  .  .  I  o  |  |  .  .  .  .  $  .  .  .  .  .  |  |  o  !  .  .  .  .  .
+19: .  .  .  .  .  I  o  |  |  . 34  -  -  -  -  -  - 35  .  |  |  o  !  .  .  .  .  .
+20:52 == == == == 58  o 36 37  . 36  -  - 35 34  -  - 37  . 36 37  o 59 == == == == 53
+21:I   o  o  o  o  o  o  o  o  o  o  o  o  |  |  o  o  o  o  o  o  o  o  o  o  o  o  !
+22:I   o 34  -  - 35  o 34  -  -  - 35  o  |  |  o 34  -  -  - 35  o 34  -  - 35  o  !
+23:I   o 36  - 35 33  o 36  -  -  - 37  o 36 37  o 36  -  -  - 37  o 33 34  - 37  o  !
+24:I   O  o  o 33 33  o  o  o  o  o  o  o  @  .  o  o  o  o  o  o  o 33 33  o  o  O  !
+25:54  - 35  o 33 33  o 34 35  o 34  -  -  -  -  -  - 35  o 34 35  o 33 33  o 34 32 55
+26:52  - 37  o 36 37  o  |  |  o 36  -  - 35 34  -  - 37  o  |  |  o 36 37  o 36 32 53
+27:I   o  o  o  o  o  o  |  |  o  o  o  o  |  |  o  o  o  o  |  |  o  o  o  o  o  o  !
+28:I   o 34  -  -  -  - 37 36  -  - 35  o  |  |  o 34  -  - 37 36  -  -  -  - 35  o  !
+29:I   o 36  -  -  -  -  -  -  -  - 37  o 36 37  o 36  -  -  -  -  -  -  -  - 37  o  !
+30:I   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  !
+31:54 _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= _= 55
+ 
